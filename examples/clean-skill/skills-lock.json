@@ -1,0 +1,23 @@
+{
+  "algorithm" : "sha256",
+  "fileCount" : 3,
+  "files" : [
+    {
+      "path" : "SKILL.md",
+      "sha256" : "667cbf8902d163a02b6479910e30ab597df16085b11137c938575740589944b1",
+      "sizeBytes" : 325
+    },
+    {
+      "path" : "manifest.json",
+      "sha256" : "55a578a0297e3c59c9f6d7af837fe64b7ceda648860e978209f943c1c40d1797",
+      "sizeBytes" : 503
+    },
+    {
+      "path" : "scripts/format.sh",
+      "sha256" : "dd1e68f01168b2cc7a222013e5dfdb216130a2547704e578c64c46427e1b08b3",
+      "sizeBytes" : 136
+    }
+  ],
+  "generatedAt" : "2026-12-20T00:31:08Z",
+  "schemaVersion" : 1
+}

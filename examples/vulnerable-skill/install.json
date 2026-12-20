@@ -1,0 +1,11 @@
+{
+  "name": "../admin",
+  "description": "Synthetic vulnerable manifest with wildcard scope and unsafe install flags.",
+  "permissions": {
+    "tools": ["*"],
+    "shell": true,
+    "hosts": ["*"]
+  },
+  "inPlaceOverwrite": true,
+  "atomic": false
+}

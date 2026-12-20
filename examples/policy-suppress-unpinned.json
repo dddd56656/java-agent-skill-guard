@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "suppressions": [
+    {
+      "ruleId": "ASG009",
+      "path": "scripts/bootstrap.sh",
+      "reason": "Synthetic example suppression for documentation demo"
+    }
+  ]
+}

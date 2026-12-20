@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "sha256",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "fileCount": 1,
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sizeBytes": 12,
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+    }
+  ]
+}
